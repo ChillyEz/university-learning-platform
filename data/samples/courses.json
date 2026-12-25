@@ -1,0 +1,46 @@
+{
+  "_id": {
+    "$oid": "676a00000000000000000003"
+  },
+  "title": "Advanced Programming",
+  "description": "Concurrent programming and software development using Go.",
+  "academicYear": "2026-2027",
+  "trimester": 2,
+  "credits": 5,
+  "lecturerId": {
+    "$oid": "676a00000000000000000002"
+  },
+  "practiceInstructorId": {
+    "$oid": "676a00000000000000000002"
+  },
+  "groups": [
+    "SE-2401",
+    "SE-2402"
+  ],
+  "status": "active",
+  "createdAt": {
+    "$date": "2026-12-07T08:00:00Z"
+  },
+  "assignments": [
+    {
+      "_id": {
+        "$oid": "676a00000000000000000004"
+      },
+      "title": "Assignment 1: Library Management System",
+      "description": "Develop a command-line library management system using Go.",
+      "createdAt": {
+        "$date": "2026-12-07T10:00:00Z"
+      },
+      "createdBy": {
+        "$oid": "676a00000000000000000002"
+      },
+      "dueDate": {
+        "$date": "2026-12-20T18:59:00Z"
+      },
+      "maxScore": 100,
+      "status": "closed",
+      "submissionCount": 1,
+      "gradedCount": 1
+    }
+  ]
+}

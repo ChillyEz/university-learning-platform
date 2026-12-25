@@ -1,0 +1,20 @@
+{
+  "_id": {
+    "$oid": "676a00000000000000000005"
+  },
+  "studentId": {
+    "$oid": "676a00000000000000000001"
+  },
+  "courseId": {
+    "$oid": "676a00000000000000000003"
+  },
+  "enrolledAt": {
+    "$date": "2026-12-07T09:00:00Z"
+  },
+  "status": "active",
+  "courseSummary": {
+    "title": "Advanced Programming",
+    "academicYear": "2026-2027",
+    "trimester": 2
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "_id": {
+    "$oid": "676a00000000000000000002"
+  },
+  "firstName": "Dana",
+  "lastName": "Akhmetova",
+  "email": "dana.akhmetova@example.edu",
+  "department": "Computer Science",
+  "position": "Senior Lecturer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2022-09-01T08:00:00Z"
+  }
+}

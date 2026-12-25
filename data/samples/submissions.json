@@ -1,0 +1,32 @@
+{
+  "_id": {
+    "$oid": "676a00000000000000000006"
+  },
+  "studentId": {
+    "$oid": "676a00000000000000000001"
+  },
+  "courseId": {
+    "$oid": "676a00000000000000000003"
+  },
+  "assignmentId": {
+    "$oid": "676a00000000000000000004"
+  },
+  "fileName": "Assignment1_ArmanSadykov.zip",
+  "fileKey": "submissions/676a00000000000000000006/assignment1.zip",
+  "submittedAt": {
+    "$date": "2026-12-19T14:30:00Z"
+  },
+  "score": 92,
+  "status": "graded",
+  "gradedBy": {
+    "$oid": "676a00000000000000000002"
+  },
+  "gradedAt": {
+    "$date": "2026-12-23T09:15:00Z"
+  },
+  "feedback": "Correct implementation with minor error-handling improvements required.",
+  "studentSummary": {
+    "firstName": "Arman",
+    "lastName": "Sadykov"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "_id": {
+    "$oid": "676a00000000000000000001"
+  },
+  "firstName": "Arman",
+  "lastName": "Sadykov",
+  "email": "arman.sadykov@example.edu",
+  "group": "SE-2401",
+  "program": "Software Engineering",
+  "enrollmentYear": 2024,
+  "isActive": true,
+  "createdAt": {
+    "$date": "2024-09-01T08:00:00Z"
+  }
+}
