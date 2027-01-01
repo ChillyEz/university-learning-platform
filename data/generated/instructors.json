@@ -1,0 +1,422 @@
+[
+  {
+    "_id": {
+      "$oid": "020000000000000000000001"
+    },
+    "firstName": "Amir",
+    "lastName": "Akhtanov",
+    "email": "instructor1@example.invalid",
+    "department": "Software Engineering",
+    "position": "Senior Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000002"
+    },
+    "firstName": "Arman",
+    "lastName": "Kaliyev",
+    "email": "instructor2@example.invalid",
+    "department": "Cybersecurity",
+    "position": "Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000003"
+    },
+    "firstName": "Almat",
+    "lastName": "Isakov",
+    "email": "instructor3@example.invalid",
+    "department": "Mathematical and Computational Science",
+    "position": "Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000004"
+    },
+    "firstName": "Aituar",
+    "lastName": "Asanov",
+    "email": "instructor4@example.invalid",
+    "department": "Software Engineering",
+    "position": "Senior Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000005"
+    },
+    "firstName": "Arlan",
+    "lastName": "Bekov",
+    "email": "instructor5@example.invalid",
+    "department": "Cybersecurity",
+    "position": "Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000006"
+    },
+    "firstName": "Denis",
+    "lastName": "Tulegenov",
+    "email": "instructor6@example.invalid",
+    "department": "Mathematical and Computational Science",
+    "position": "Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000007"
+    },
+    "firstName": "Dana",
+    "lastName": "Zhaksylykov",
+    "email": "instructor7@example.invalid",
+    "department": "Software Engineering",
+    "position": "Senior Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000008"
+    },
+    "firstName": "Aruzhan",
+    "lastName": "Ivanov",
+    "email": "instructor8@example.invalid",
+    "department": "Cybersecurity",
+    "position": "Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000009"
+    },
+    "firstName": "Aigerim",
+    "lastName": "Sadykov",
+    "email": "instructor9@example.invalid",
+    "department": "Mathematical and Computational Science",
+    "position": "Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000000a"
+    },
+    "firstName": "Madina",
+    "lastName": "Amanov",
+    "email": "instructor10@example.invalid",
+    "department": "Software Engineering",
+    "position": "Senior Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000000b"
+    },
+    "firstName": "Amir",
+    "lastName": "Karimov",
+    "email": "instructor11@example.invalid",
+    "department": "Cybersecurity",
+    "position": "Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000000c"
+    },
+    "firstName": "Arman",
+    "lastName": "Akhtanov",
+    "email": "instructor12@example.invalid",
+    "department": "Mathematical and Computational Science",
+    "position": "Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000000d"
+    },
+    "firstName": "Almat",
+    "lastName": "Kaliyev",
+    "email": "instructor13@example.invalid",
+    "department": "Software Engineering",
+    "position": "Senior Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000000e"
+    },
+    "firstName": "Aituar",
+    "lastName": "Isakov",
+    "email": "instructor14@example.invalid",
+    "department": "Cybersecurity",
+    "position": "Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000000f"
+    },
+    "firstName": "Arlan",
+    "lastName": "Asanov",
+    "email": "instructor15@example.invalid",
+    "department": "Mathematical and Computational Science",
+    "position": "Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000010"
+    },
+    "firstName": "Denis",
+    "lastName": "Bekov",
+    "email": "instructor16@example.invalid",
+    "department": "Software Engineering",
+    "position": "Senior Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000011"
+    },
+    "firstName": "Dana",
+    "lastName": "Tulegenov",
+    "email": "instructor17@example.invalid",
+    "department": "Cybersecurity",
+    "position": "Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000012"
+    },
+    "firstName": "Aruzhan",
+    "lastName": "Zhaksylykov",
+    "email": "instructor18@example.invalid",
+    "department": "Mathematical and Computational Science",
+    "position": "Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000013"
+    },
+    "firstName": "Aigerim",
+    "lastName": "Ivanov",
+    "email": "instructor19@example.invalid",
+    "department": "Software Engineering",
+    "position": "Senior Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000014"
+    },
+    "firstName": "Madina",
+    "lastName": "Sadykov",
+    "email": "instructor20@example.invalid",
+    "department": "Cybersecurity",
+    "position": "Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000015"
+    },
+    "firstName": "Amir",
+    "lastName": "Amanov",
+    "email": "instructor21@example.invalid",
+    "department": "Mathematical and Computational Science",
+    "position": "Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000016"
+    },
+    "firstName": "Arman",
+    "lastName": "Karimov",
+    "email": "instructor22@example.invalid",
+    "department": "Software Engineering",
+    "position": "Senior Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000017"
+    },
+    "firstName": "Almat",
+    "lastName": "Akhtanov",
+    "email": "instructor23@example.invalid",
+    "department": "Cybersecurity",
+    "position": "Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000018"
+    },
+    "firstName": "Aituar",
+    "lastName": "Kaliyev",
+    "email": "instructor24@example.invalid",
+    "department": "Mathematical and Computational Science",
+    "position": "Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "020000000000000000000019"
+    },
+    "firstName": "Arlan",
+    "lastName": "Isakov",
+    "email": "instructor25@example.invalid",
+    "department": "Software Engineering",
+    "position": "Senior Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000001a"
+    },
+    "firstName": "Denis",
+    "lastName": "Asanov",
+    "email": "instructor26@example.invalid",
+    "department": "Cybersecurity",
+    "position": "Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000001b"
+    },
+    "firstName": "Dana",
+    "lastName": "Bekov",
+    "email": "instructor27@example.invalid",
+    "department": "Mathematical and Computational Science",
+    "position": "Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000001c"
+    },
+    "firstName": "Aruzhan",
+    "lastName": "Tulegenov",
+    "email": "instructor28@example.invalid",
+    "department": "Software Engineering",
+    "position": "Senior Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000001d"
+    },
+    "firstName": "Aigerim",
+    "lastName": "Zhaksylykov",
+    "email": "instructor29@example.invalid",
+    "department": "Cybersecurity",
+    "position": "Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "02000000000000000000001e"
+    },
+    "firstName": "Madina",
+    "lastName": "Ivanov",
+    "email": "instructor30@example.invalid",
+    "department": "Mathematical and Computational Science",
+    "position": "Lecturer",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-01T09:00:00Z"
+    }
+  }
+]
