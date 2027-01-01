@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram name="Sequence - Operation 1">
+    <mxGraphModel dx="1120" dy="475" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1120" pageHeight="475" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p0" value="Student" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#315C83;fillColor=#F2F7FA;fontStyle=1;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="7" y="14" width="222" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="l0" value="" style="endArrow=none;dashed=1;strokeColor=#8A9AA9;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="118" y="57" as="sourcePoint" />
+            <mxPoint x="118" y="459" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1" value="LMS application" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#315C83;fillColor=#F2F7FA;fontStyle=1;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="294" y="14" width="222" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="l1" value="" style="endArrow=none;dashed=1;strokeColor=#8A9AA9;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="57" as="sourcePoint" />
+            <mxPoint x="405" y="459" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2" value="MongoDB: enrollments" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#315C83;fillColor=#F2F7FA;fontStyle=1;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="589" y="14" width="222" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="l2" value="" style="endArrow=none;dashed=1;strokeColor=#8A9AA9;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="57" as="sourcePoint" />
+            <mxPoint x="700" y="459" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3" value="MongoDB: courses" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#315C83;fillColor=#F2F7FA;fontStyle=1;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="876" y="14" width="222" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="l3" value="" style="endArrow=none;dashed=1;strokeColor=#8A9AA9;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="987" y="57" as="sourcePoint" />
+            <mxPoint x="987" y="459" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m91" value="1. Open course (studentId, courseId)" style="endArrow=open;endFill=0;html=1;fontSize=14;strokeColor=#253548;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="118" y="91" as="sourcePoint" />
+            <mxPoint x="405" y="91" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m137" value="2. findOne: studentId, courseId, active" style="endArrow=open;endFill=0;html=1;fontSize=14;strokeColor=#253548;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="137" as="sourcePoint" />
+            <mxPoint x="700" y="137" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m179" value="3. Enrollment document / null" style="endArrow=open;endFill=0;html=1;fontSize=14;strokeColor=#253548;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="179" as="sourcePoint" />
+            <mxPoint x="405" y="179" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alt" value="" style="fillColor=none;strokeColor=#253548;" vertex="1" parent="1">
+          <mxGeometry x="19" y="195" width="1082" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="altlabel" value="alt" style="fillColor=#D6E2EC;strokeColor=#253548;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="19" y="195" width="55" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="cond" value="[Active enrollment found]" style="text;html=1;fontStyle=1;align=left;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="82" y="195" width="270" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="m255" value="4a. findOne: course ID + filter visible assignments" style="endArrow=open;endFill=0;html=1;fontSize=14;strokeColor=#253548;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="255" as="sourcePoint" />
+            <mxPoint x="987" y="255" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m300" value="5a. Course details and published / closed assignments" style="endArrow=open;endFill=0;html=1;fontSize=14;strokeColor=#253548;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="987" y="300" as="sourcePoint" />
+            <mxPoint x="405" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m345" value="6a. Display course and assignments" style="endArrow=open;endFill=0;html=1;fontSize=14;strokeColor=#253548;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="345" as="sourcePoint" />
+            <mxPoint x="118" y="345" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="elseLine" value="" style="endArrow=none;dashed=1;strokeColor=#253548;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="19" y="364" as="sourcePoint" />
+            <mxPoint x="1101" y="364" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="else" value="[No active enrollment]" style="text;html=1;fontStyle=1;align=left;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="29" y="367" width="250" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="m425" value="4b. Deny access / raise error" style="endArrow=open;endFill=0;html=1;fontSize=14;strokeColor=#253548;dashed=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="425" as="sourcePoint" />
+            <mxPoint x="118" y="425" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
